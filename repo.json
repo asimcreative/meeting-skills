@@ -1,0 +1,84 @@
+{
+  "name": "meeting-skills",
+  "title": "Meeting Skills",
+  "headline": "running better meetings, from the agenda and facilitation to minutes, decisions and action items",
+  "description": "Meeting skills for AI agents: agendas, minutes, facilitation, actions",
+  "intro": "Meeting Skills is a free, open-source collection of 17 agent skills that help you run better meetings: decide whether to meet, write a meeting agenda, facilitate, take meeting minutes, log decisions and follow up on action items. Each skill is a SKILL.md file that teaches an AI agent the questions to ask, the order of work, the traps and the checks for one meeting task, from a daily standup or retrospective to a board meeting. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For team leads, project managers, founders, committee secretaries and anyone who chairs or organises meetings, from a daily standup to a board meeting. You get skills that test whether a meeting is needed, turn topics into an agenda with owners and time boxes, prepare a pre-read, coach you through facilitation and tense moments, run retrospectives and workshops, write minutes and recaps from notes or transcripts, and keep decision logs and action trackers that people actually use. The skills draft messages and records for you to review; they never send invites, cancel meetings or message people without your OK.",
+  "accent": "#1d4a5c",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "meetings",
+    "meeting-agenda",
+    "meeting-minutes",
+    "meeting-notes",
+    "facilitation",
+    "action-items",
+    "decision-log",
+    "retrospective",
+    "standup",
+    "hybrid-meetings",
+    "workshop",
+    "board-meetings",
+    "productivity",
+    "remote-work",
+    "agile"
+  ],
+  "tryFirst": [
+    {
+      "problem": "I have a list of topics and a meeting tomorrow. Turn it into a proper agenda.",
+      "skill": "agenda-builder"
+    },
+    {
+      "problem": "Here are my messy notes from the call. Can you write the minutes?",
+      "skill": "meeting-minutes-writer"
+    },
+    {
+      "problem": "We agree on actions in every meeting and nobody does them.",
+      "skill": "action-item-tracker"
+    },
+    {
+      "problem": "Half my week is meetings. Which ones can I cut?",
+      "skill": "recurring-meeting-audit"
+    },
+    {
+      "problem": "Our meetings always end with 'let's discuss it again next week'.",
+      "skill": "decision-method-picker"
+    },
+    {
+      "problem": "One person talks over everyone in our team meeting. What do I say?",
+      "skill": "difficult-meeting-moments"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What should a meeting agenda include?",
+      "a": "A one-sentence purpose, the outcomes wanted, and items written as questions, each with a type (decide, discuss or inform), a lead, a time box and any pre-read. Keep the first few minutes for an agenda check and the last few for reading back decisions and actions."
+    },
+    {
+      "q": "What is the difference between meeting minutes and meeting notes?",
+      "a": "Notes are an informal record for the team, usually decisions and actions with a little context. Minutes are a more formal record, often required for boards and committees, that list attendance, exact resolutions and how they were decided, and they are usually approved at the next meeting."
+    },
+    {
+      "q": "How do I write action items that get done?",
+      "a": "Give every action a concrete verb, one named owner, a due date the owner agreed to, and a clear description of what exists when it is finished. Track them in one list and follow up before the due date rather than at the next meeting."
+    },
+    {
+      "q": "How do you run an effective meeting?",
+      "a": "Start with one clear purpose and an agenda of questions with time boxes, say how decisions will be made before discussing them, and keep the last few minutes to read back decisions, owners and dates. Then send a short recap the same day."
+    },
+    {
+      "q": "What is a quorum in a meeting?",
+      "a": "A quorum is the minimum number or share of members who must be present for a formal meeting to make valid decisions. The figure is set by the body's own governing documents and sometimes by law, so check those rather than assuming a number."
+    },
+    {
+      "q": "Is it legal to record a meeting?",
+      "a": "It depends on where the participants are, because recording and consent laws differ by country and sometimes by region, and many organisations also have their own policy. Tell people before you record, and check the law and your policy if you are unsure."
+    }
+  ]
+}

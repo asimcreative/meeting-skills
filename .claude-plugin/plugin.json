@@ -1,0 +1,21 @@
+{
+  "name": "meeting-skills",
+  "description": "Running better meetings, from the agenda and facilitation to minutes, decisions and action items. 17 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/meeting-skills/",
+  "repository": "https://github.com/asimcreative/meeting-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "meetings",
+    "meeting-agenda",
+    "meeting-minutes"
+  ]
+}

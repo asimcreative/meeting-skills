@@ -1,0 +1,16 @@
+{
+  "name": "meeting-skills",
+  "description": "Running better meetings, from the agenda and facilitation to minutes, decisions and action items. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "meeting-skills",
+      "source": "./",
+      "description": "Running better meetings, from the agenda and facilitation to minutes, decisions and action items. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}
